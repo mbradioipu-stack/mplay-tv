@@ -1,7 +1,7 @@
 {
   "apkUrl": "https://mbradioipu-stack.github.io/mplay-tv/mp-play.apk",
-  "notes": "Novidades sem mudar o numero visivel (6.2): no menu de canais ao vivo, clicar em outro servidor agora abre nas CATEGORIAS do servidor trocado, para voce escolher a categoria antes de ver os canais (nao abre mais em Todos os canais), usando a lista ja guardada na TV sem baixar de novo; o canal atual continua tocando e so muda quando voce clica num canal do servidor trocado. So canais ao vivo: filmes e series mantem como estao. Player e avisos inteligentes sem mudanca.",
+  "notes": "Novidades sem mudar o numero visivel (6.2): assistindo um canal ao vivo, o menu agora abre mostrando SO as categorias, com o canal continuando a tocar atras. Ao clicar numa categoria (OK ou seta direita), surge a coluna do meio com os canais dela para escolher o canal, com a previa do programa ao lado como antes. Seta esquerda nos canais volta para so as categorias e Voltar nas categorias fecha o menu. Troca de servidor no menu continua abrindo nas Categorias do servidor trocado. Player e avisos inteligentes sem mudanca.",
   "sizeBytes": 2387738,
-  "versionCode": 59,
+  "versionCode": 60,
   "versionName": "6.2"
 }
