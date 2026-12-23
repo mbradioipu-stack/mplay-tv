@@ -1,0 +1,196 @@
+{
+    "games": [
+        {
+            "away": "Dallas Mavericks",
+            "channels": [
+                "Prime Video",
+                "NBA League Pass"
+            ],
+            "comp": "NBA",
+            "date": "2026-12-23",
+            "dur": 150,
+            "home": "Golden State Warriors",
+            "time": "00:30"
+        },
+        {
+            "away": "Sk\u00ebnderbeu",
+            "channels": [
+                "DAZN"
+            ],
+            "comp": "Campeonato Alban\u00eas",
+            "date": "2026-12-23",
+            "dur": 150,
+            "home": "La\u00e7i",
+            "time": "09:30"
+        },
+        {
+            "away": "Al-Nassr",
+            "channels": [
+                "Band",
+                "sportv",
+                "BandSports",
+                "XSports",
+                "Canal GOAT"
+            ],
+            "comp": "Supercopa da Ar\u00e1bia Saudita (Final)",
+            "date": "2026-12-23",
+            "dur": 150,
+            "home": "Al-Ahli",
+            "note": "pode mudar para 14h conforme a grade",
+            "time": "13:00"
+        },
+        {
+            "away": "Elbasani",
+            "channels": [
+                "DAZN"
+            ],
+            "comp": "Campeonato Alban\u00eas",
+            "date": "2026-12-23",
+            "dur": 150,
+            "home": "Partizani",
+            "time": "14:30"
+        },
+        {
+            "away": "Vora",
+            "channels": [
+                "DAZN"
+            ],
+            "comp": "Campeonato Alban\u00eas",
+            "date": "2026-12-23",
+            "dur": 150,
+            "home": "Vllaznia",
+            "time": "14:30"
+        },
+        {
+            "away": "AEK",
+            "channels": [
+                "SportyNet",
+                "YouTube da SportyNet"
+            ],
+            "comp": "Campeonato Grego",
+            "date": "2026-12-23",
+            "dur": 150,
+            "home": "Olympiacos",
+            "time": "15:00"
+        },
+        {
+            "away": "Piripiri-PI",
+            "channels": [
+                "TV Globo",
+                "sportv",
+                "Globoplay",
+                "ge tv"
+            ],
+            "comp": "Copa Maria Bonita (Final)",
+            "date": "2026-12-23",
+            "dur": 150,
+            "home": "Sport",
+            "time": "15:30"
+        },
+        {
+            "away": "Suzano",
+            "channels": [
+                "sportv2"
+            ],
+            "comp": "Superliga Masculina de V\u00f4lei",
+            "date": "2026-12-23",
+            "dur": 120,
+            "home": "S\u00e3o Jos\u00e9",
+            "time": "18:30"
+        },
+        {
+            "away": "Bauru",
+            "channels": [
+                "ge tv"
+            ],
+            "comp": "Superliga Masculina de V\u00f4lei",
+            "date": "2026-12-23",
+            "dur": 120,
+            "home": "Guarulhos",
+            "time": "18:30"
+        },
+        {
+            "away": "Palermo",
+            "channels": [
+                "SportyNet",
+                "YouTube da SportyNet"
+            ],
+            "comp": "Campeonato Italiano \u2013 S\u00e9rie B",
+            "date": "2026-12-23",
+            "dur": 150,
+            "home": "Modena",
+            "time": "19:00"
+        },
+        {
+            "away": "Pinheiros",
+            "channels": [
+                "XSports",
+                "Flamengo TV"
+            ],
+            "comp": "NBB",
+            "date": "2026-12-23",
+            "dur": 150,
+            "home": "Flamengo",
+            "time": "20:00"
+        },
+        {
+            "away": "Minas",
+            "channels": [
+                "ESPN",
+                "Disney+"
+            ],
+            "comp": "NBB",
+            "date": "2026-12-23",
+            "dur": 150,
+            "home": "Corinthians",
+            "time": "20:00"
+        },
+        {
+            "away": "Detroit Pistons",
+            "channels": [
+                "NBA League Pass"
+            ],
+            "comp": "NBA",
+            "date": "2026-12-23",
+            "dur": 150,
+            "home": "Atlanta Hawks",
+            "time": "21:00"
+        },
+        {
+            "away": "Charlotte Hornets",
+            "channels": [
+                "NBA League Pass"
+            ],
+            "comp": "NBA",
+            "date": "2026-12-23",
+            "dur": 150,
+            "home": "Orlando Magic",
+            "time": "21:00"
+        },
+        {
+            "away": "Philadelphia 76ers",
+            "channels": [
+                "Prime Video"
+            ],
+            "comp": "NBA",
+            "date": "2026-12-23",
+            "dur": 150,
+            "home": "Houston Rockets",
+            "time": "21:30"
+        },
+        {
+            "away": "Los Angeles Lakers",
+            "channels": [
+                "Prime Video"
+            ],
+            "comp": "NBA",
+            "date": "2026-12-23",
+            "dur": 150,
+            "home": "Denver Nuggets",
+            "time": "23:50"
+        }
+    ],
+    "timezone": "America/Sao_Paulo",
+    "updatedAt": "2026-12-22",
+    "version": 1
+}
