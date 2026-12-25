@@ -1,7 +1,7 @@
 {
   "apkUrl": "https://mbradioipu-stack.github.io/mplay-tv/mp-play.apk",
-  "notes": "Função nova no MPlay TV: menu deslizante de canais",
+  "notes": "Correções para melhorias",
   "sizeBytes": 2420506,
-  "versionCode": 69,
+  "versionCode": 70,
   "versionName": "6.2"
 }
