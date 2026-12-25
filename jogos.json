@@ -1,76 +1,96 @@
 {
     "games": [
         {
-            "home": "Los Angeles Lakers",
-            "away": "Denver Nuggets",
+            "home": "New York Knicks",
+            "away": "San Antonio Spurs",
             "comp": "NBA",
-            "date": "2026-12-24",
-            "time": "00:00",
+            "date": "2026-12-25",
+            "time": "14:00",
             "dur": 150,
             "channels": [
-                "Prime Video",
+                "ESPN 2",
+                "Disney+",
                 "NBA League Pass"
             ]
         },
         {
-            "home": "Sacramento Kings",
-            "away": "Dallas Mavericks",
-            "comp": "NBA",
-            "date": "2026-12-24",
-            "time": "00:00",
-            "dur": 150,
-            "channels": [
-                "NBA League Pass"
-            ]
-        },
-        {
-            "home": "Los Angeles Clippers",
-            "away": "Golden State Warriors",
-            "comp": "NBA",
-            "date": "2026-12-24",
-            "time": "00:30",
-            "dur": 150,
-            "channels": [
-                "NBA League Pass"
-            ]
-        },
-        {
-            "home": "Dinamo City",
-            "away": "Tirana",
-            "comp": "Campeonato Albanês",
-            "date": "2026-12-24",
-            "time": "14:30",
-            "dur": 150,
-            "channels": [
-                "DAZN"
-            ]
-        },
-        {
-            "home": "Teuta",
-            "away": "Egnatia",
-            "comp": "Campeonato Albanês",
-            "date": "2026-12-24",
-            "time": "14:30",
-            "dur": 150,
-            "channels": [
-                "DAZN"
-            ]
-        },
-        {
-            "home": "Philadelphia Eagles",
-            "away": "Houston Texans",
+            "home": "Chicago Bears",
+            "away": "Green Bay Packers",
             "comp": "NFL",
-            "date": "2026-12-24",
+            "date": "2026-12-25",
+            "time": "15:00",
+            "dur": 150,
+            "channels": [
+                "Netflix",
+                "NFL Game Pass"
+            ]
+        },
+        {
+            "home": "Boston Celtics",
+            "away": "Miami Heat",
+            "comp": "NBA",
+            "date": "2026-12-25",
+            "time": "16:30",
+            "dur": 150,
+            "channels": [
+                "ESPN 2",
+                "Disney+",
+                "NBA League Pass"
+            ]
+        },
+        {
+            "home": "Denver Broncos",
+            "away": "Buffalo Bills",
+            "comp": "NFL",
+            "date": "2026-12-25",
+            "time": "18:30",
+            "dur": 150,
+            "channels": [
+                "Netflix",
+                "NFL Game Pass"
+            ]
+        },
+        {
+            "home": "Los Angeles Lakers",
+            "away": "Philadelphia 76ers",
+            "comp": "NBA",
+            "date": "2026-12-25",
+            "time": "19:00",
+            "dur": 150,
+            "channels": [
+                "ESPN 2",
+                "Disney+",
+                "NBA League Pass"
+            ]
+        },
+        {
+            "home": "Minnesota Timberwolves",
+            "away": "Oklahoma City Thunder",
+            "comp": "NBA",
+            "date": "2026-12-25",
+            "time": "22:00",
+            "dur": 150,
+            "channels": [
+                "ESPN 2",
+                "Disney+",
+                "NBA League Pass"
+            ]
+        },
+        {
+            "home": "Seattle Seahawks",
+            "away": "Los Angeles Rams",
+            "comp": "NFL",
+            "date": "2026-12-25",
             "time": "22:15",
             "dur": 150,
             "channels": [
                 "sportv",
-                "ge tv",
-                "Globoplay"
+                "Globoplay",
+                "NFL Game Pass"
             ]
         }
     ],
     "timezone": "America/Sao_Paulo",
-    "updatedAt": "2026-12-23",
+    "updatedAt": "2026-12-24",
     "version": 1
 }
