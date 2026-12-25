@@ -1,7 +1,7 @@
 {
   "apkUrl": "https://mbradioipu-stack.github.io/mplay-tv/mp-play.apk",
-  "notes": "Jogos do dia: só os programados",
-  "sizeBytes": 2416410,
-  "versionCode": 68,
+  "notes": "Função nova no MPlay TV: menu deslizante de canais",
+  "sizeBytes": 2420506,
+  "versionCode": 69,
   "versionName": "6.2"
 }
