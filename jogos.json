@@ -1,94 +1,199 @@
 {
     "games": [
         {
-            "away": "Braga",
-            "channels": [
-                "ESPN",
-                "Disney+"
-            ],
-            "comp": "Liga Portugal",
-            "date": "2026-12-28",
-            "dur": 150,
-            "home": "Marítimo",
-            "time": "15:00"
-        },
-        {
-            "away": "Nacional",
-            "channels": [
-                "ESPN",
-                "Disney+"
-            ],
-            "comp": "Liga Portugal",
-            "date": "2026-12-28",
-            "dur": 150,
-            "home": "Porto",
-            "time": "17:45"
-        },
-        {
-            "away": "Basquete Cearense",
-            "channels": [
-                "Rede Ita",
-                "YouTube NBB CAIXA"
-            ],
-            "comp": "NBB",
-            "date": "2026-12-28",
-            "dur": 150,
-            "home": "Unifacisa",
-            "note": "Rede Ita de Campina Grande; Arena Hoje também indica YouTube NBB CAIXA.",
-            "time": "19:30"
-        },
-        {
-            "away": "New Orleans Pelicans",
-            "channels": [
-                "NBA League Pass"
-            ],
-            "comp": "NBA",
-            "date": "2026-12-28",
-            "dur": 150,
-            "home": "Toronto Raptors",
-            "time": "21:30"
-        },
-        {
-            "away": "Cleveland Cavaliers",
+            "away": "Minnesota Timberwolves",
             "channels": [
                 "ESPN 4",
                 "Disney+",
                 "NBA League Pass"
             ],
             "comp": "NBA",
-            "date": "2026-12-28",
+            "date": "2026-12-29",
             "dur": 150,
-            "home": "Boston Celtics",
+            "home": "Denver Nuggets",
             "note": "OndeAssistir indica ESPN 4; Arena Hoje indica ESPN, sem número.",
-            "time": "22:00"
+            "time": "00:30"
         },
         {
-            "away": "New York Giants",
+            "away": "União Corinthians",
+            "channels": [
+                "YouTube NBB CAIXA"
+            ],
+            "comp": "NBB",
+            "date": "2026-12-29",
+            "dur": 150,
+            "home": "Paulistano",
+            "note": "Arena Hoje e o site do Paulistano indicam 11h; OndeAssistir listava 19h30.",
+            "time": "11:00"
+        },
+        {
+            "away": "Panathinaikos",
+            "channels": [
+                "XSports",
+                "YouTube da XSports"
+            ],
+            "comp": "Euroliga",
+            "date": "2026-12-29",
+            "dur": 150,
+            "home": "Fenerbahçe",
+            "note": "Jogo às 14h45; grade da XSports/OndeAssistir entra às 14h30.",
+            "time": "14:45"
+        },
+        {
+            "away": "Blackburn Rovers",
+            "channels": [
+                "ESPN"
+            ],
+            "comp": "Championship",
+            "date": "2026-12-29",
+            "dur": 150,
+            "home": "Wrexham",
+            "time": "15:00"
+        },
+        {
+            "away": "Brighton",
+            "channels": [
+                "ESPN 4",
+                "Disney+"
+            ],
+            "comp": "Premier League",
+            "date": "2026-12-29",
+            "dur": 150,
+            "home": "Tottenham",
+            "time": "16:30"
+        },
+        {
+            "away": "Leeds United",
+            "channels": [
+                "Disney+ Premium"
+            ],
+            "comp": "Premier League",
+            "date": "2026-12-29",
+            "dur": 150,
+            "home": "Hull City",
+            "time": "16:30"
+        },
+        {
+            "away": "Dubai",
+            "channels": [
+                "XSports",
+                "YouTube da XSports"
+            ],
+            "comp": "Euroliga",
+            "date": "2026-12-29",
+            "dur": 150,
+            "home": "Real Madrid",
+            "time": "17:00"
+        },
+        {
+            "away": "Manchester City",
+            "channels": [
+                "ESPN",
+                "Disney+"
+            ],
+            "comp": "Premier League",
+            "date": "2026-12-29",
+            "dur": 150,
+            "home": "Everton",
+            "time": "17:15"
+        },
+        {
+            "away": "Sporting",
+            "channels": [
+                "ESPN 3",
+                "Disney+"
+            ],
+            "comp": "Liga Portugal",
+            "date": "2026-12-29",
+            "dur": 150,
+            "home": "Benfica",
+            "time": "17:45"
+        },
+        {
+            "away": "Franca",
             "channels": [
                 "ESPN 2",
-                "Disney+",
-                "NFL Game Pass"
+                "Disney+"
             ],
-            "comp": "NFL",
-            "date": "2026-12-28",
+            "comp": "NBB",
+            "date": "2026-12-29",
             "dur": 150,
-            "home": "Detroit Lions",
+            "home": "Pinheiros",
             "note": "OndeAssistir indica ESPN 2; Arena Hoje indica ESPN, sem número.",
-            "time": "22:15"
+            "time": "18:00"
         },
         {
-            "away": "Golden State Warriors",
+            "away": "Botafogo",
+            "channels": [
+                "sportv 2"
+            ],
+            "comp": "NBB",
+            "date": "2026-12-29",
+            "dur": 150,
+            "home": "Minas",
+            "note": "OndeAssistir indica sportv 2; Arena Hoje indica sportv, sem número.",
+            "time": "19:30"
+        },
+        {
+            "away": "Flamengo",
+            "channels": [
+                "XSports",
+                "Flamengo TV",
+                "YouTube da XSports"
+            ],
+            "comp": "NBB",
+            "date": "2026-12-29",
+            "dur": 150,
+            "home": "Cruzeiro",
+            "time": "19:30"
+        },
+        {
+            "away": "Caxias do Sul",
+            "channels": [
+                "YouTube NBB CAIXA"
+            ],
+            "comp": "NBB",
+            "date": "2026-12-29",
+            "dur": 150,
+            "home": "Corinthians",
+            "time": "20:00"
+        },
+        {
+            "away": "Chicago Bulls",
             "channels": [
                 "NBA League Pass"
             ],
             "comp": "NBA",
-            "date": "2026-12-28",
+            "date": "2026-12-29",
             "dur": 150,
-            "home": "Phoenix Suns",
-            "time": "23:00"
+            "home": "Atlanta Hawks",
+            "time": "21:00"
+        },
+        {
+            "away": "Miami Heat",
+            "channels": [
+                "Prime Video",
+                "NBA League Pass"
+            ],
+            "comp": "NBA",
+            "date": "2026-12-29",
+            "dur": 150,
+            "home": "Dallas Mavericks",
+            "time": "22:00"
+        },
+        {
+            "away": "Milwaukee Bucks",
+            "channels": [
+                "NBA League Pass"
+            ],
+            "comp": "NBA",
+            "date": "2026-12-29",
+            "dur": 150,
+            "home": "Oklahoma City Thunder",
+            "time": "22:00"
         }
     ],
     "timezone": "America/Sao_Paulo",
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-28",
     "version": 1
 }
